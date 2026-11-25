@@ -1,6 +1,9 @@
 {
   "maths1": {
     "name": "Mathematics 1",
+    "code": "MC1101",
+    "year": 1,
+    "dep": "first_year",
     "data": {
       "Assignments": [
         {
@@ -109,6 +112,9 @@
   },
   "beee": {
     "name": "Basic Electrical & Electronics Eng.",
+    "code": "EE1108",
+    "year": 1,
+    "dep": "first_year",
     "data": {
       "Lab": [
         {
@@ -222,6 +228,9 @@
   },
   "m2": {
     "name": "Mathematics 2",
+    "code": "MC1201",
+    "year": 1,
+    "dep": "first_year",
     "data": {
       "Assignments": [
         {
@@ -325,6 +334,9 @@
   },
   "mechanics": {
     "name": "Engineering Mechanics",
+    "code": "CE1103",
+    "year": 1,
+    "dep": "first_year",
     "data": {
       "Lab": [
         {
@@ -477,6 +489,9 @@
   },
   "chemistry": {
     "name": "Engineering Chemistry",
+    "code": "CY1107",
+    "year": 1,
+    "dep": "first_year",
     "data": {
       "Assignments": [
         {
@@ -607,6 +622,9 @@
   },
   "physics": {
     "name": "Physics",
+    "code": "PY1102",
+    "year": 1,
+    "dep": "first_year",
     "data": {
       "Lab": [
         {
@@ -809,6 +827,9 @@
   },
   "evs": {
     "name": "Environmental Science",
+    "code": "CY1110",
+    "year": 1,
+    "dep": "first_year",
     "data": {
       "Assignments": [
         {
@@ -932,6 +953,9 @@
   },
   "biology": {
     "name": "Biology for Engineers",
+    "code": "BS1111",
+    "year": 1,
+    "dep": "first_year",
     "data": {
       "Syllabus": [
         {
@@ -1033,6 +1057,9 @@
   },
   "manufacturing-science": {
     "name": "Manufacturing Science",
+    "code": "ME1109",
+    "year": 1,
+    "dep": "first_year",
     "data": {
       "Lab": [
         {
@@ -1131,6 +1158,9 @@
   },
   "graphics": {
     "name": "Engineering Graphics",
+    "code": "ME1104",
+    "year": 1,
+    "dep": "first_year",
     "data": {
       "Assignments": [
         {
@@ -1212,6 +1242,9 @@
   },
   "computer-programming": {
     "name": "Computer Programming",
+    "code": "CS1105",
+    "year": 1,
+    "dep": "first_year",
     "data": {
       "Assignments": [
         {
@@ -1365,6 +1398,9 @@
   },
   "communication-skills": {
     "name": "Communication Skills",
+    "code": "HS1106",
+    "year": 1,
+    "dep": "first_year",
     "data": {
       "Notes": [
         {
@@ -1472,6 +1508,1207 @@
           "link": "https://raw.githubusercontent.com/iamwsumit/manit/refs/heads/main/content/communication-skills/books/PD_Chaturvedi.pdf"
         }
       ]
+    }
+  },
+  "indian-knowledge-systems": {
+    "name": "Indian Knowledge Systems and Cognitive Well Being",
+    "code": "HS1112",
+    "year": 1,
+    "dep": "first_year",
+    "data": {
+      "Notes": [],
+      "PYPs": [],
+      "Assignments": [],
+      "Books": []
+    }
+  },
+  "applied-numerical-methods": {
+    "name": "Applied Numerical Methods",
+    "code": "MCMT2001",
+    "year": 2,
+    "dep": "me",
+    "data": {
+      "Notes": [],
+      "PYPs": [
+        {
+          "title": "Mid Term (Sep 2025)",
+          "desc": "Mathematics-3 Mid Term Exam - 29 Sep 2025",
+          "link": "https://raw.githubusercontent.com/iamwsumit/manit/refs/heads/main/content/applied-numerical-methods/pyq/mid_term_sep_2025.pdf"
+        },
+        {
+          "title": "End Term (Nov 2025)",
+          "desc": "Mathematics-3 End Term Examination - Nov 2025",
+          "link": "https://raw.githubusercontent.com/iamwsumit/manit/refs/heads/main/content/applied-numerical-methods/pyq/end_term_nov_2025.pdf"
+        },
+        {
+          "title": "End Term (2022)",
+          "desc": "Mathematics-III End Term Examination",
+          "link": "https://raw.githubusercontent.com/iamwsumit/manit/refs/heads/main/content/applied-numerical-methods/pyq/end_term_2022.pdf"
+        },
+        {
+          "title": "Mini Test (Aug 2023)",
+          "desc": "Mathematics-III Mini Test - Aug 2023",
+          "link": "https://raw.githubusercontent.com/iamwsumit/manit/refs/heads/main/content/applied-numerical-methods/pyq/mini_test_aug_2023.pdf"
+        },
+        {
+          "title": "Mid Term (2023)",
+          "desc": "Mathematics-III Mid Term Examination - Jul-Dec 2023",
+          "link": "https://raw.githubusercontent.com/iamwsumit/manit/refs/heads/main/content/applied-numerical-methods/pyq/mid_term_2023.pdf"
+        },
+        {
+          "title": "Mid Term (2022)",
+          "desc": "Maths-III Mid Term Examination",
+          "link": "https://raw.githubusercontent.com/iamwsumit/manit/refs/heads/main/content/applied-numerical-methods/pyq/mid_term_2022.pdf"
+        }
+      ],
+      "Assignments": [],
+      "Books": []
+    }
+  },
+  "engineering-thermodynamics": {
+    "name": "Engineering Thermodynamics",
+    "code": "ME2101",
+    "year": 2,
+    "dep": "me",
+    "data": {
+      "Notes": [],
+      "PYPs": [
+        {
+          "title": "Mid Term (Oct 2025)",
+          "desc": "Engineering Thermodynamics Mid Term Examination - 07 Oct 2025",
+          "link": "https://raw.githubusercontent.com/iamwsumit/manit/refs/heads/main/content/engineering-thermodynamics/pyq/mid_term_oct_2025.pdf"
+        },
+        {
+          "title": "End Term (Nov 2025)",
+          "desc": "Engineering Thermodynamics End Term Examination - 19 Nov 2025",
+          "link": "https://raw.githubusercontent.com/iamwsumit/manit/refs/heads/main/content/engineering-thermodynamics/pyq/end_term_nov_2025.pdf"
+        },
+        {
+          "title": "End Term (Dec 2022)",
+          "desc": "Thermodynamics End Term Examination - Dec 2022",
+          "link": "https://raw.githubusercontent.com/iamwsumit/manit/refs/heads/main/content/engineering-thermodynamics/pyq/end_term_dec_2022.pdf"
+        },
+        {
+          "title": "Mid Term (Sep 2023)",
+          "desc": "Thermodynamics Mid Term Examination - Sep 2023",
+          "link": "https://raw.githubusercontent.com/iamwsumit/manit/refs/heads/main/content/engineering-thermodynamics/pyq/mid_term_sep_2023.pdf"
+        },
+        {
+          "title": "End Term (Nov 2023)",
+          "desc": "Thermodynamics End Term Examination - Nov 2023",
+          "link": "https://raw.githubusercontent.com/iamwsumit/manit/refs/heads/main/content/engineering-thermodynamics/pyq/end_term_nov_2023.pdf"
+        },
+        {
+          "title": "Mid Term (2022)",
+          "desc": "Thermodynamics Mid Term Examination",
+          "link": "https://raw.githubusercontent.com/iamwsumit/manit/refs/heads/main/content/engineering-thermodynamics/pyq/mid_term_2022.pdf"
+        }
+      ],
+      "Assignments": [],
+      "Books": []
+    }
+  },
+  "mechanics-of-materials": {
+    "name": "Mechanics of Materials",
+    "code": "ME2102",
+    "year": 2,
+    "dep": "me",
+    "data": {
+      "Notes": [],
+      "PYPs": [
+        {
+          "title": "Mid Term (Sep-Oct 2025)",
+          "desc": "Mechanics of Materials Mid Term Examination - Sep-Oct 2025",
+          "link": "https://raw.githubusercontent.com/iamwsumit/manit/refs/heads/main/content/mechanics-of-materials/pyq/mid_term_oct_2025.pdf"
+        },
+        {
+          "title": "End Term (Nov 2025)",
+          "desc": "Mechanics of Materials End Term Examination - Nov 2025",
+          "link": "https://raw.githubusercontent.com/iamwsumit/manit/refs/heads/main/content/mechanics-of-materials/pyq/end_term_nov_2025.pdf"
+        },
+        {
+          "title": "End Term (Dec 2022)",
+          "desc": "Mechanics of Materials End Term Examination - Dec 2022",
+          "link": "https://raw.githubusercontent.com/iamwsumit/manit/refs/heads/main/content/mechanics-of-materials/pyq/end_term_dec_2022.pdf"
+        },
+        {
+          "title": "Mid Term (Sep 2023)",
+          "desc": "Mechanics of Materials Mid Term Examination - Sep 2023",
+          "link": "https://raw.githubusercontent.com/iamwsumit/manit/refs/heads/main/content/mechanics-of-materials/pyq/mid_term_sep_2023.pdf"
+        },
+        {
+          "title": "End Term (Nov 2023)",
+          "desc": "Mechanics of Materials End Term Examination - Nov 2023",
+          "link": "https://raw.githubusercontent.com/iamwsumit/manit/refs/heads/main/content/mechanics-of-materials/pyq/end_term_nov_2023.pdf"
+        },
+        {
+          "title": "Mid Term (2022)",
+          "desc": "Mechanics of Materials Mid Term Examination",
+          "link": "https://raw.githubusercontent.com/iamwsumit/manit/refs/heads/main/content/mechanics-of-materials/pyq/mid_term_2022.pdf"
+        },
+        {
+          "title": "Mini Test (2022)",
+          "desc": "Mechanics of Materials Mini Test",
+          "link": "https://raw.githubusercontent.com/iamwsumit/manit/refs/heads/main/content/mechanics-of-materials/pyq/mini_test_2022.pdf"
+        }
+      ],
+      "Assignments": [],
+      "Books": []
+    }
+  },
+  "material-science-and-engineering": {
+    "name": "Material Science and Engineering",
+    "code": "ME2103",
+    "year": 2,
+    "dep": "me",
+    "data": {
+      "Notes": [],
+      "PYPs": [
+        {
+          "title": "Mini Test (Aug 2025)",
+          "desc": "Material Science and Engineering Mini Test - 22 Aug 2025",
+          "link": "https://raw.githubusercontent.com/iamwsumit/manit/refs/heads/main/content/material-science-and-engineering/pyq/mini_test_aug_2025.pdf"
+        },
+        {
+          "title": "Mid Term (Oct 2025)",
+          "desc": "Material Science and Engineering Mid Term Exam - Oct 2025",
+          "link": "https://raw.githubusercontent.com/iamwsumit/manit/refs/heads/main/content/material-science-and-engineering/pyq/mid_term_oct_2025.pdf"
+        },
+        {
+          "title": "End Term (Nov 2025)",
+          "desc": "Material Science and Engineering End Term Exam - 21 Nov 2025",
+          "link": "https://raw.githubusercontent.com/iamwsumit/manit/refs/heads/main/content/material-science-and-engineering/pyq/end_term_nov_2025.pdf"
+        },
+        {
+          "title": "End Term (2022)",
+          "desc": "Material Science & Engineering End Term Examination",
+          "link": "https://raw.githubusercontent.com/iamwsumit/manit/refs/heads/main/content/material-science-and-engineering/pyq/end_term_2022.pdf"
+        },
+        {
+          "title": "End Term (Nov 2023)",
+          "desc": "Materials Science and Engineering End Term Examination - Nov 2023",
+          "link": "https://raw.githubusercontent.com/iamwsumit/manit/refs/heads/main/content/material-science-and-engineering/pyq/end_term_nov_2023.pdf"
+        },
+        {
+          "title": "Mid Term (Nov 2022)",
+          "desc": "Materials Science and Engineering Mid Term Test - Nov 2022",
+          "link": "https://raw.githubusercontent.com/iamwsumit/manit/refs/heads/main/content/material-science-and-engineering/pyq/mid_term_nov_2022.pdf"
+        },
+        {
+          "title": "Mini Test (Nov 2022)",
+          "desc": "Materials Science and Engineering Mini Test - Nov 2022",
+          "link": "https://raw.githubusercontent.com/iamwsumit/manit/refs/heads/main/content/material-science-and-engineering/pyq/mini_test_nov_2022.pdf"
+        }
+      ],
+      "Assignments": [],
+      "Books": []
+    }
+  },
+  "mechanism-of-machines": {
+    "name": "Mechanism of Machines",
+    "code": "ME2104",
+    "year": 2,
+    "dep": "me",
+    "data": {
+      "Notes": [],
+      "PYPs": [
+        {
+          "title": "Mini Test (Feb 2026)",
+          "desc": "Mechanism of Machines Mini Test - Feb 2026",
+          "link": "https://raw.githubusercontent.com/iamwsumit/manit/refs/heads/main/content/mechanism-of-machines/pyq/mini_test_feb_2026.pdf"
+        },
+        {
+          "title": "Mid Term (Mar 2026)",
+          "desc": "Mechanism of Machines Mid Term Examination - 20 Mar 2026",
+          "link": "https://raw.githubusercontent.com/iamwsumit/manit/refs/heads/main/content/mechanism-of-machines/pyq/mid_term_mar_2026.pdf"
+        },
+        {
+          "title": "End Term (Apr 2026)",
+          "desc": "Mechanism of Machines End Term Examination - Apr 2026",
+          "link": "https://raw.githubusercontent.com/iamwsumit/manit/refs/heads/main/content/mechanism-of-machines/pyq/end_term_apr_2026.pdf"
+        },
+        {
+          "title": "Mid Term (Mar 2023)",
+          "desc": "Mechanism of Machines Mid Term Exam - Mar 2023",
+          "link": "https://raw.githubusercontent.com/iamwsumit/manit/refs/heads/main/content/mechanism-of-machines/pyq/mid_term_mar_2023.pdf"
+        },
+        {
+          "title": "End Term (May 2023)",
+          "desc": "Mechanism of Machines End Term Exam - May 2023",
+          "link": "https://raw.githubusercontent.com/iamwsumit/manit/refs/heads/main/content/mechanism-of-machines/pyq/end_term_may_2023.pdf"
+        }
+      ],
+      "Assignments": [],
+      "Books": []
+    }
+  },
+  "professional-practices": {
+    "name": "Professional Practices",
+    "code": "ME2108",
+    "year": 2,
+    "dep": "me",
+    "data": {
+      "Notes": [],
+      "PYPs": [],
+      "Assignments": [],
+      "Books": []
+    }
+  },
+  "entrepreneurship-and-ipr": {
+    "name": "Entrepreneurship and IPR",
+    "code": "ME2109",
+    "year": 2,
+    "dep": "me",
+    "data": {
+      "Notes": [],
+      "PYPs": [
+        {
+          "title": "Mid Term (Sep 2025)",
+          "desc": "Fundamentals of Entrepreneurship Mid Term Exam - Sep 2025",
+          "link": "https://raw.githubusercontent.com/iamwsumit/manit/refs/heads/main/content/entrepreneurship-and-ipr/pyq/mid_term_sep_2025.pdf"
+        },
+        {
+          "title": "End Term (Nov 2025)",
+          "desc": "Fundamentals of Entrepreneurship End Term Exam - Nov 2025",
+          "link": "https://raw.githubusercontent.com/iamwsumit/manit/refs/heads/main/content/entrepreneurship-and-ipr/pyq/end_term_nov_2025.pdf"
+        },
+        {
+          "title": "End Term (Nov 2023)",
+          "desc": "Fundamentals of Entrepreneurship End Term Examination - Nov 2023",
+          "link": "https://raw.githubusercontent.com/iamwsumit/manit/refs/heads/main/content/entrepreneurship-and-ipr/pyq/end_term_nov_2023.pdf"
+        }
+      ],
+      "Assignments": [],
+      "Books": []
+    }
+  },
+  "electrical-engineering-and-machines": {
+    "name": "Electrical Engineering and Machines",
+    "code": "EE2209",
+    "year": 2,
+    "dep": "me",
+    "data": {
+      "Notes": [],
+      "PYPs": [],
+      "Assignments": [],
+      "Books": []
+    }
+  },
+  "mechanical-drawing-and-cad": {
+    "name": "Engineering and Mechanical Drawing with CAD",
+    "code": "ME2201",
+    "year": 2,
+    "dep": "me",
+    "data": {
+      "Notes": [],
+      "PYPs": [
+        {
+          "title": "Mid Term (Oct 2025)",
+          "desc": "Mechanical Drawing and CAD Mid Term Examination - 03 Oct 2025",
+          "link": "https://raw.githubusercontent.com/iamwsumit/manit/refs/heads/main/content/mechanical-drawing-and-cad/pyq/mid_term_oct_2025.pdf"
+        },
+        {
+          "title": "End Term (Nov 2025)",
+          "desc": "Mechanical Drawing and CAD End Term Examination - 20 Nov 2025",
+          "link": "https://raw.githubusercontent.com/iamwsumit/manit/refs/heads/main/content/mechanical-drawing-and-cad/pyq/end_term_nov_2025.pdf"
+        },
+        {
+          "title": "End Term (2022)",
+          "desc": "Mechanical Drawing and CAD End Term Examination",
+          "link": "https://raw.githubusercontent.com/iamwsumit/manit/refs/heads/main/content/mechanical-drawing-and-cad/pyq/end_term_2022.pdf"
+        },
+        {
+          "title": "Mini Test (Aug 2023)",
+          "desc": "Mechanical Drawing and CAD Mini Test - 25 Aug 2023",
+          "link": "https://raw.githubusercontent.com/iamwsumit/manit/refs/heads/main/content/mechanical-drawing-and-cad/pyq/mini_test_aug_2023.pdf"
+        },
+        {
+          "title": "Mid Term (Sep 2023)",
+          "desc": "Mechanical Drawing and CAD Mid Term Exam - 29 Sep 2023",
+          "link": "https://raw.githubusercontent.com/iamwsumit/manit/refs/heads/main/content/mechanical-drawing-and-cad/pyq/mid_term_sep_2023.pdf"
+        },
+        {
+          "title": "End Term (Nov 2023)",
+          "desc": "Mechanical Drawing and CAD End Term Examination - 24 Nov 2023",
+          "link": "https://raw.githubusercontent.com/iamwsumit/manit/refs/heads/main/content/mechanical-drawing-and-cad/pyq/end_term_nov_2023.pdf"
+        },
+        {
+          "title": "Mid Term (2022)",
+          "desc": "Mechanical Drawing and CAD Mid Term Examination",
+          "link": "https://raw.githubusercontent.com/iamwsumit/manit/refs/heads/main/content/mechanical-drawing-and-cad/pyq/mid_term_2022.pdf"
+        },
+        {
+          "title": "Mini Test (2022)",
+          "desc": "Machine Drawing and CAD Mini Test",
+          "link": "https://raw.githubusercontent.com/iamwsumit/manit/refs/heads/main/content/mechanical-drawing-and-cad/pyq/mini_test_2022.pdf"
+        }
+      ],
+      "Assignments": [],
+      "Books": []
+    }
+  },
+  "fluid-mechanics-and-fluid-power": {
+    "name": "Fluid Mechanics & Fluid Power",
+    "code": "ME2202",
+    "year": 2,
+    "dep": "me",
+    "data": {
+      "Notes": [],
+      "PYPs": [],
+      "Assignments": [],
+      "Books": []
+    }
+  },
+  "manufacturing-processes": {
+    "name": "Manufacturing Processes & Total Productive Maintenance",
+    "code": "ME2203",
+    "year": 2,
+    "dep": "me",
+    "data": {
+      "Notes": [],
+      "PYPs": [
+        {
+          "title": "Mini Test",
+          "desc": "Manufacturing Processes 1 Mini Test",
+          "link": "https://raw.githubusercontent.com/iamwsumit/manit/refs/heads/main/content/manufacturing-processes/pyq/mini_test_2026.pdf"
+        },
+        {
+          "title": "End Term (May 2026)",
+          "desc": "Manufacturing Processes 1 End Term Examination - Jan-May 2026",
+          "link": "https://raw.githubusercontent.com/iamwsumit/manit/refs/heads/main/content/manufacturing-processes/pyq/end_term_may_2026.pdf"
+        },
+        {
+          "title": "Mid Term (Mar 2023)",
+          "desc": "Manufacturing Processes-1 Mid Term Exam - Mar 2023",
+          "link": "https://raw.githubusercontent.com/iamwsumit/manit/refs/heads/main/content/manufacturing-processes/pyq/mid_term_mar_2023.pdf"
+        },
+        {
+          "title": "End Term (Apr 2023)",
+          "desc": "Manufacturing Processes-1 End Term Exam - Apr 2023",
+          "link": "https://raw.githubusercontent.com/iamwsumit/manit/refs/heads/main/content/manufacturing-processes/pyq/end_term_apr_2023.pdf"
+        }
+      ],
+      "Assignments": [],
+      "Books": []
+    }
+  },
+  "mechanical-measurements": {
+    "name": "Mechanical, Electrical and Electronics Measurements",
+    "code": "ME2204",
+    "year": 2,
+    "dep": "me",
+    "data": {
+      "Notes": [],
+      "PYPs": [
+        {
+          "title": "Mid Term (Mar 2026)",
+          "desc": "Mechanical Measurements Mid Term Examination - 25 Mar 2026",
+          "link": "https://raw.githubusercontent.com/iamwsumit/manit/refs/heads/main/content/mechanical-measurements/pyq/mid_term_mar_2026.pdf"
+        },
+        {
+          "title": "End Term (May 2025)",
+          "desc": "Mechanical Measurements End Term Test - 08 May 2025",
+          "link": "https://raw.githubusercontent.com/iamwsumit/manit/refs/heads/main/content/mechanical-measurements/pyq/end_term_may_2025.pdf"
+        }
+      ],
+      "Assignments": [],
+      "Books": []
+    }
+  },
+  "fundamentals-of-design-methods": {
+    "name": "Fundamentals of Design Methods",
+    "code": "ME24252",
+    "year": 2,
+    "dep": "me",
+    "data": {
+      "Notes": [],
+      "PYPs": [
+        {
+          "title": "End Term (2026)",
+          "desc": "Fundamental of Design End Examination",
+          "link": "https://raw.githubusercontent.com/iamwsumit/manit/refs/heads/main/content/fundamentals-of-design-methods/pyq/end_term_2026.pdf"
+        },
+        {
+          "title": "Mid Term (Mar 2023)",
+          "desc": "Fundamentals of Design Mid Term Examination - Mar 2023",
+          "link": "https://raw.githubusercontent.com/iamwsumit/manit/refs/heads/main/content/fundamentals-of-design-methods/pyq/mid_term_mar_2023.pdf"
+        },
+        {
+          "title": "End Term (2023)",
+          "desc": "Fundamentals of Design End Term Examination",
+          "link": "https://raw.githubusercontent.com/iamwsumit/manit/refs/heads/main/content/fundamentals-of-design-methods/pyq/end_term_2023.pdf"
+        }
+      ],
+      "Assignments": [],
+      "Books": []
+    }
+  },
+  "industrial-engineering-and-operations-research": {
+    "name": "Industrial Engineering and Operations Research",
+    "code": "ME24224",
+    "year": 2,
+    "dep": "me",
+    "data": {
+      "Notes": [],
+      "PYPs": [
+        {
+          "title": "Mid Term (Mar 2026)",
+          "desc": "Industrial Engineering and Operations Research Mid Term Exam - 24 Mar 2026",
+          "link": "https://raw.githubusercontent.com/iamwsumit/manit/refs/heads/main/content/industrial-engineering-and-operations-research/pyq/mid_term_mar_2026.pdf"
+        },
+        {
+          "title": "End Term (May 2026)",
+          "desc": "Industrial Engineering and Operations Research End Term Exam - May 2026",
+          "link": "https://raw.githubusercontent.com/iamwsumit/manit/refs/heads/main/content/industrial-engineering-and-operations-research/pyq/end_term_may_2026.pdf"
+        },
+        {
+          "title": "Mini Test (Feb 2023)",
+          "desc": "Industrial Engineering and Operations Research Mini Test - 09 Feb 2023",
+          "link": "https://raw.githubusercontent.com/iamwsumit/manit/refs/heads/main/content/industrial-engineering-and-operations-research/pyq/mini_test_feb_2023.pdf"
+        },
+        {
+          "title": "Mid Term (Mar 2023)",
+          "desc": "Industrial Engineering and Operations Research Mid Term - 16 Mar 2023",
+          "link": "https://raw.githubusercontent.com/iamwsumit/manit/refs/heads/main/content/industrial-engineering-and-operations-research/pyq/mid_term_mar_2023.pdf"
+        },
+        {
+          "title": "End Term (May 2023)",
+          "desc": "Industrial Engineering and Operations Research End Term Exam - 03 May 2023",
+          "link": "https://raw.githubusercontent.com/iamwsumit/manit/refs/heads/main/content/industrial-engineering-and-operations-research/pyq/end_term_may_2023.pdf"
+        },
+        {
+          "title": "Mathematics-IV / OR Mid Term (Mar 2023)",
+          "desc": "Mathematics-IV (LPP & Systems) Mid Term Exam - 13 Mar 2023",
+          "link": "https://raw.githubusercontent.com/iamwsumit/manit/refs/heads/main/content/industrial-engineering-and-operations-research/pyq/maths4_mid_term_mar_2023.pdf"
+        },
+        {
+          "title": "Mathematics-IV / OR End Term (May 2023)",
+          "desc": "Mathematics-IV (LPP & Assignment) End Term Exam",
+          "link": "https://raw.githubusercontent.com/iamwsumit/manit/refs/heads/main/content/industrial-engineering-and-operations-research/pyq/maths4_end_term_may_2023.pdf"
+        }
+      ],
+      "Assignments": [],
+      "Books": []
+    }
+  },
+  "machine-design-1": {
+    "name": "Machine Design-1",
+    "code": "ME24221",
+    "year": 3,
+    "dep": "me",
+    "data": {
+      "Notes": [],
+      "PYPs": [
+        {
+          "title": "Mini Test",
+          "desc": "Machine Design Mini Test",
+          "link": "https://raw.githubusercontent.com/iamwsumit/manit/refs/heads/main/content/machine-design-1/pyq/mini_test_2026.pdf"
+        },
+        {
+          "title": "Mid Term (Mar 2026)",
+          "desc": "Machine Design-1 Mid Term Test - 23 Mar 2026",
+          "link": "https://raw.githubusercontent.com/iamwsumit/manit/refs/heads/main/content/machine-design-1/pyq/mid_term_mar_2026.pdf"
+        },
+        {
+          "title": "End Term (May 2026)",
+          "desc": "Machine Design-1 End Term Examination - 04 May 2026",
+          "link": "https://raw.githubusercontent.com/iamwsumit/manit/refs/heads/main/content/machine-design-1/pyq/end_term_may_2026.pdf"
+        },
+        {
+          "title": "Mid Term (2023)",
+          "desc": "Machine Design-1 Mid Test",
+          "link": "https://raw.githubusercontent.com/iamwsumit/manit/refs/heads/main/content/machine-design-1/pyq/mid_term_2023.pdf"
+        },
+        {
+          "title": "End Term (Apr 2023)",
+          "desc": "Machine Design-1 End Term Examination - Apr 2023",
+          "link": "https://raw.githubusercontent.com/iamwsumit/manit/refs/heads/main/content/machine-design-1/pyq/end_term_apr_2023.pdf"
+        }
+      ],
+      "Assignments": [],
+      "Books": []
+    }
+  },
+  "engineering-management": {
+    "name": "Engineering Management",
+    "code": "ME24351",
+    "year": 3,
+    "dep": "me",
+    "data": {
+      "Notes": [],
+      "PYPs": [
+        {
+          "title": "Mini Test (Aug 2025)",
+          "desc": "Engineering Management Mini Test - Aug 2025",
+          "link": "https://raw.githubusercontent.com/iamwsumit/manit/refs/heads/main/content/engineering-management/pyq/mini_test_aug_2025.pdf"
+        },
+        {
+          "title": "Mid Term (2024)",
+          "desc": "Engineering Management Mid Term Exam",
+          "link": "https://raw.githubusercontent.com/iamwsumit/manit/refs/heads/main/content/engineering-management/pyq/mid_term_2024.pdf"
+        },
+        {
+          "title": "End Term (Nov 2024)",
+          "desc": "Engineering Management End Term Exam - Nov 2024",
+          "link": "https://raw.githubusercontent.com/iamwsumit/manit/refs/heads/main/content/engineering-management/pyq/end_term_nov_2024.pdf"
+        },
+        {
+          "title": "Mid Term (Sep 2025)",
+          "desc": "Engineering Management Mid Term Exam - 29 Sep 2025",
+          "link": "https://raw.githubusercontent.com/iamwsumit/manit/refs/heads/main/content/engineering-management/pyq/mid_term_sep_2025.pdf"
+        },
+        {
+          "title": "End Term (Nov 2025)",
+          "desc": "Engineering Management End Term Exam - Nov 2025",
+          "link": "https://raw.githubusercontent.com/iamwsumit/manit/refs/heads/main/content/engineering-management/pyq/end_term_nov_2025.pdf"
+        },
+        {
+          "title": "Mini Test (Aug 2026)",
+          "desc": "Engineering Management Mini Test - 20 Aug 2026",
+          "link": "https://raw.githubusercontent.com/iamwsumit/manit/refs/heads/main/content/engineering-management/pyq/mini_test_aug_2026.pdf"
+        },
+        {
+          "title": "Mid Term (Sep 2026)",
+          "desc": "Engineering Management Mid Term Exam - 21 Sep 2026",
+          "link": "https://raw.githubusercontent.com/iamwsumit/manit/refs/heads/main/content/engineering-management/pyq/mid_term_sep_2026.pdf"
+        },
+        {
+          "title": "End Term (Nov 2026)",
+          "desc": "Engineering Management End Term Exam - 18 Nov 2026",
+          "link": "https://raw.githubusercontent.com/iamwsumit/manit/refs/heads/main/content/engineering-management/pyq/end_term_nov_2026.pdf"
+        }
+      ],
+      "Assignments": [],
+      "Books": []
+    }
+  },
+  "machine-design-2": {
+    "name": "Machine Design-2",
+    "code": "ME24311",
+    "year": 3,
+    "dep": "me",
+    "data": {
+      "Notes": [],
+      "PYPs": [
+        {
+          "title": "Mid Term (2024)",
+          "desc": "Machine Design-2 Mid Term Exam - Sept/Oct 2024",
+          "link": "https://raw.githubusercontent.com/iamwsumit/manit/refs/heads/main/content/machine-design-2/pyq/mid_term_2024.pdf"
+        },
+        {
+          "title": "End Term (Nov 2024)",
+          "desc": "Machine Design-2 End Term Exam - Nov 2024",
+          "link": "https://raw.githubusercontent.com/iamwsumit/manit/refs/heads/main/content/machine-design-2/pyq/end_term_nov_2024.pdf"
+        },
+        {
+          "title": "Mid Term (2025)",
+          "desc": "Machine Design-2 Mid Term Exam - Sept/Oct 2025",
+          "link": "https://raw.githubusercontent.com/iamwsumit/manit/refs/heads/main/content/machine-design-2/pyq/mid_term_2025.pdf"
+        },
+        {
+          "title": "End Term (Nov 2025)",
+          "desc": "Machine Design-2 End Term Exam - Nov 2025",
+          "link": "https://raw.githubusercontent.com/iamwsumit/manit/refs/heads/main/content/machine-design-2/pyq/end_term_nov_2025.pdf"
+        },
+        {
+          "title": "Mini Test (Aug 2026)",
+          "desc": "Machine Design-2 Mini Test - 19 Aug 2026",
+          "link": "https://raw.githubusercontent.com/iamwsumit/manit/refs/heads/main/content/machine-design-2/pyq/mini_test_aug_2026.pdf"
+        },
+        {
+          "title": "Mid Term (Sep 2026)",
+          "desc": "Machine Design-2 Mid Term Exam - Sep 2026",
+          "link": "https://raw.githubusercontent.com/iamwsumit/manit/refs/heads/main/content/machine-design-2/pyq/mid_term_sep_2026.pdf"
+        },
+        {
+          "title": "End Term (Nov 2026)",
+          "desc": "Machine Design-2 End Term Examination - Nov 2026",
+          "link": "https://raw.githubusercontent.com/iamwsumit/manit/refs/heads/main/content/machine-design-2/pyq/end_term_nov_2026.pdf"
+        }
+      ],
+      "Assignments": [],
+      "Books": []
+    }
+  },
+  "machining-processes": {
+    "name": "Machining Processes",
+    "code": "ME24312",
+    "year": 3,
+    "dep": "me",
+    "data": {
+      "Notes": [],
+      "PYPs": [
+        {
+          "title": "Mid Term (Mar 2025)",
+          "desc": "Manufacturing Processes-2 Mid Term Exam - Mar 2025",
+          "link": "https://raw.githubusercontent.com/iamwsumit/manit/refs/heads/main/content/machining-processes/pyq/mid_term_mar_2025.pdf"
+        },
+        {
+          "title": "End Term (May 2025)",
+          "desc": "Manufacturing Processes-2 End Term Exam - Apr/May 2025",
+          "link": "https://raw.githubusercontent.com/iamwsumit/manit/refs/heads/main/content/machining-processes/pyq/end_term_may_2025.pdf"
+        },
+        {
+          "title": "Mid Term (Mar 2026)",
+          "desc": "Manufacturing Processes-2 Mid Term Exam - Mar 2026",
+          "link": "https://raw.githubusercontent.com/iamwsumit/manit/refs/heads/main/content/machining-processes/pyq/mid_term_mar_2026.pdf"
+        },
+        {
+          "title": "Quiz 1 (2026)",
+          "desc": "Machining Processes Quiz 1",
+          "link": "https://raw.githubusercontent.com/iamwsumit/manit/refs/heads/main/content/machining-processes/pyq/quiz_1_2026.pdf"
+        },
+        {
+          "title": "Quiz 2 (2026)",
+          "desc": "Machining Processes Quiz 2",
+          "link": "https://raw.githubusercontent.com/iamwsumit/manit/refs/heads/main/content/machining-processes/pyq/quiz_2_2026.pdf"
+        },
+        {
+          "title": "Mid Term (Sep 2026)",
+          "desc": "Machining Processes Mid Term Exam - 25 Sep 2026",
+          "link": "https://raw.githubusercontent.com/iamwsumit/manit/refs/heads/main/content/machining-processes/pyq/mid_term_sep_2026.pdf"
+        },
+        {
+          "title": "End Term (Nov 2026)",
+          "desc": "Machining Processes End Term Examination - 25 Nov 2026",
+          "link": "https://raw.githubusercontent.com/iamwsumit/manit/refs/heads/main/content/machining-processes/pyq/end_term_nov_2026.pdf"
+        }
+      ],
+      "Assignments": [],
+      "Books": []
+    }
+  },
+  "fluid-mechanics": {
+    "name": "Fluid Mechanics",
+    "code": "ME24313",
+    "year": 3,
+    "dep": "me",
+    "data": {
+      "Notes": [],
+      "PYPs": [
+        {
+          "title": "Mid Term (Sep 2024)",
+          "desc": "Fluid Mechanics Mid Term Exam - Sep 2024",
+          "link": "https://raw.githubusercontent.com/iamwsumit/manit/refs/heads/main/content/fluid-mechanics/pyq/mid_term_sep_2024.pdf"
+        },
+        {
+          "title": "End Term (Nov 2024)",
+          "desc": "Fluid Mechanics End Term Exam - Nov 2024",
+          "link": "https://raw.githubusercontent.com/iamwsumit/manit/refs/heads/main/content/fluid-mechanics/pyq/end_term_nov_2024.pdf"
+        },
+        {
+          "title": "Surprise Quiz 2",
+          "desc": "Fluid Mechanics & Hydraulic Machines Surprise Quiz 2",
+          "link": "https://raw.githubusercontent.com/iamwsumit/manit/refs/heads/main/content/fluid-mechanics/pyq/surprise_quiz_2.pdf"
+        },
+        {
+          "title": "Mini Test (Aug 2025)",
+          "desc": "Fluid Mechanics Mini Test - Aug 2025",
+          "link": "https://raw.githubusercontent.com/iamwsumit/manit/refs/heads/main/content/fluid-mechanics/pyq/mini_test_aug_2025.pdf"
+        },
+        {
+          "title": "Mid Term (Sep 2025)",
+          "desc": "Fluid Mechanics Mid Term Exam - Sep 2025",
+          "link": "https://raw.githubusercontent.com/iamwsumit/manit/refs/heads/main/content/fluid-mechanics/pyq/mid_term_sep_2025.pdf"
+        },
+        {
+          "title": "End Term (Nov 2025)",
+          "desc": "Fluid Mechanics End Term Exam - Nov 2025",
+          "link": "https://raw.githubusercontent.com/iamwsumit/manit/refs/heads/main/content/fluid-mechanics/pyq/end_term_nov_2025.pdf"
+        },
+        {
+          "title": "Mid Term (Set 2)",
+          "desc": "Fluid Mechanics Mid Term Exam (Alternate)",
+          "link": "https://raw.githubusercontent.com/iamwsumit/manit/refs/heads/main/content/fluid-mechanics/pyq/mid_term_alt.pdf"
+        },
+        {
+          "title": "Mid Term (Sep 2026)",
+          "desc": "Fluid Mechanics Mid Semester Examination - Sep 2026",
+          "link": "https://raw.githubusercontent.com/iamwsumit/manit/refs/heads/main/content/fluid-mechanics/pyq/mid_term_sep_2026.pdf"
+        },
+        {
+          "title": "End Term (Nov 2026)",
+          "desc": "Fluid Mechanics End Semester Examination - Nov 2026",
+          "link": "https://raw.githubusercontent.com/iamwsumit/manit/refs/heads/main/content/fluid-mechanics/pyq/end_term_nov_2026.pdf"
+        }
+      ],
+      "Assignments": [],
+      "Books": []
+    }
+  },
+  "electrical-machines": {
+    "name": "Electrical Machines",
+    "code": "EE24332",
+    "year": 3,
+    "dep": "me",
+    "data": {
+      "Notes": [],
+      "PYPs": [
+        {
+          "title": "Mid Term (Oct 2024)",
+          "desc": "Electrical Machines Mid Term Exam - Oct 2024",
+          "link": "https://raw.githubusercontent.com/iamwsumit/manit/refs/heads/main/content/electrical-machines/pyq/mid_term_oct_2024.pdf"
+        },
+        {
+          "title": "End Term (Nov 2024)",
+          "desc": "Electrical Machines End Term Exam - Nov 2024",
+          "link": "https://raw.githubusercontent.com/iamwsumit/manit/refs/heads/main/content/electrical-machines/pyq/end_term_nov_2024.pdf"
+        },
+        {
+          "title": "Mid Term (Sep 2025)",
+          "desc": "Electrical Machines Mid Term Exam - Sep 2025",
+          "link": "https://raw.githubusercontent.com/iamwsumit/manit/refs/heads/main/content/electrical-machines/pyq/mid_term_sep_2025.pdf"
+        },
+        {
+          "title": "End Term (Nov 2025)",
+          "desc": "Electrical Machines End Term Exam - Nov 2025",
+          "link": "https://raw.githubusercontent.com/iamwsumit/manit/refs/heads/main/content/electrical-machines/pyq/end_term_nov_2025.pdf"
+        },
+        {
+          "title": "Mid Term (Sep 2026)",
+          "desc": "Electrical Machines Mid Term Examination - 23 Sep 2026",
+          "link": "https://raw.githubusercontent.com/iamwsumit/manit/refs/heads/main/content/electrical-machines/pyq/mid_term_sep_2026.pdf"
+        },
+        {
+          "title": "End Term (Nov 2026)",
+          "desc": "Electrical Machines End Term Examination - 20 Nov 2026",
+          "link": "https://raw.githubusercontent.com/iamwsumit/manit/refs/heads/main/content/electrical-machines/pyq/end_term_nov_2026.pdf"
+        }
+      ],
+      "Assignments": [],
+      "Books": []
+    }
+  },
+  "data-structures-and-algorithm": {
+    "name": "Data Structures and Algorithm",
+    "code": "CS24352",
+    "year": 3,
+    "dep": "me",
+    "data": {
+      "Notes": [],
+      "PYPs": [
+        {
+          "title": "Mid Test (Mar 2025)",
+          "desc": "Data Structures & Algorithms Mid Test - Mar 2025",
+          "link": "https://raw.githubusercontent.com/iamwsumit/manit/refs/heads/main/content/data-structures-and-algorithm/pyq/mid_term_mar_2025.pdf"
+        },
+        {
+          "title": "End Test (May 2025)",
+          "desc": "Data Structures & Algorithms End Test - May 2025",
+          "link": "https://raw.githubusercontent.com/iamwsumit/manit/refs/heads/main/content/data-structures-and-algorithm/pyq/end_term_may_2025.pdf"
+        },
+        {
+          "title": "Mid Term (Mar 2026)",
+          "desc": "Data Structures & Algorithms Mid Term Exam - Mar 2026",
+          "link": "https://raw.githubusercontent.com/iamwsumit/manit/refs/heads/main/content/data-structures-and-algorithm/pyq/mid_term_mar_2026.pdf"
+        }
+      ],
+      "Assignments": [],
+      "Books": []
+    }
+  },
+  "heat-and-mass-transfer": {
+    "name": "Heat and Mass Transfer",
+    "code": "ME24321",
+    "year": 3,
+    "dep": "me",
+    "data": {
+      "Notes": [],
+      "PYPs": [
+        {
+          "title": "Mid Term (Mar 2025)",
+          "desc": "Heat & Mass Transfer Mid Term Exam - Mar 2025",
+          "link": "https://raw.githubusercontent.com/iamwsumit/manit/refs/heads/main/content/heat-and-mass-transfer/pyq/mid_term_mar_2025.pdf"
+        },
+        {
+          "title": "Mid Term (Set 2)",
+          "desc": "Heat & Mass Transfer Mid Term Exam",
+          "link": "https://raw.githubusercontent.com/iamwsumit/manit/refs/heads/main/content/heat-and-mass-transfer/pyq/mid_term_hmt.pdf"
+        },
+        {
+          "title": "End Term (May 2025)",
+          "desc": "Heat & Mass Transfer End Term Exam - 15 May 2025",
+          "link": "https://raw.githubusercontent.com/iamwsumit/manit/refs/heads/main/content/heat-and-mass-transfer/pyq/end_term_may_2025.pdf"
+        },
+        {
+          "title": "End Term (May 2026)",
+          "desc": "Heat & Mass Transfer End Term Exam - May 2026",
+          "link": "https://raw.githubusercontent.com/iamwsumit/manit/refs/heads/main/content/heat-and-mass-transfer/pyq/end_term_may_2026.pdf"
+        }
+      ],
+      "Assignments": [],
+      "Books": []
+    }
+  },
+  "turbomachines": {
+    "name": "Turbomachines",
+    "code": "ME24322",
+    "year": 3,
+    "dep": "me",
+    "data": {
+      "Notes": [],
+      "PYPs": [
+        {
+          "title": "Mini Test",
+          "desc": "Turbomachines Mini Test",
+          "link": "https://raw.githubusercontent.com/iamwsumit/manit/refs/heads/main/content/turbomachines/pyq/mini_test.pdf"
+        },
+        {
+          "title": "Mid Term (Mar 2025)",
+          "desc": "Turbomachines Mid Term Exam - Mar 2025",
+          "link": "https://raw.githubusercontent.com/iamwsumit/manit/refs/heads/main/content/turbomachines/pyq/mid_term_mar_2025.pdf"
+        },
+        {
+          "title": "End Term (May 2025)",
+          "desc": "Turbomachines End Term Exam - Apr/May 2025",
+          "link": "https://raw.githubusercontent.com/iamwsumit/manit/refs/heads/main/content/turbomachines/pyq/end_term_may_2025.pdf"
+        },
+        {
+          "title": "Turbomachines Lab Test",
+          "desc": "Turbomachines Lab Quiz/Test",
+          "link": "https://raw.githubusercontent.com/iamwsumit/manit/refs/heads/main/content/turbomachines/pyq/lab_test.pdf"
+        },
+        {
+          "title": "Mid Term (Mar 2026)",
+          "desc": "Turbomachines Mid Term Exam - Mar 2026",
+          "link": "https://raw.githubusercontent.com/iamwsumit/manit/refs/heads/main/content/turbomachines/pyq/mid_term_mar_2026.pdf"
+        },
+        {
+          "title": "End Term (May 2026)",
+          "desc": "Turbomachines End Term Exam - May 2026",
+          "link": "https://raw.githubusercontent.com/iamwsumit/manit/refs/heads/main/content/turbomachines/pyq/end_term_may_2026.pdf"
+        }
+      ],
+      "Assignments": [],
+      "Books": []
+    }
+  },
+  "ic-and-hybrid-engines": {
+    "name": "Internal Combustion and Hybrid Engines",
+    "code": "ME24323",
+    "year": 3,
+    "dep": "me",
+    "data": {
+      "Notes": [],
+      "PYPs": [
+        {
+          "title": "Quiz 1 (IC Engine & Gas Turbine)",
+          "desc": "IC Engine and Gas Turbine Quiz 1",
+          "link": "https://raw.githubusercontent.com/iamwsumit/manit/refs/heads/main/content/ic-and-hybrid-engines/pyq/quiz_1.pdf"
+        },
+        {
+          "title": "Quiz 2 (IC Engine & Gas Turbine)",
+          "desc": "IC Engine and Gas Turbine Quiz 2",
+          "link": "https://raw.githubusercontent.com/iamwsumit/manit/refs/heads/main/content/ic-and-hybrid-engines/pyq/quiz_2.pdf"
+        },
+        {
+          "title": "Mid Term (Sep 2025)",
+          "desc": "IC Engine and Gas Turbine Mid Term Exam - Sep 2025",
+          "link": "https://raw.githubusercontent.com/iamwsumit/manit/refs/heads/main/content/ic-and-hybrid-engines/pyq/mid_term_sep_2025.pdf"
+        },
+        {
+          "title": "Mid Term (V Sem)",
+          "desc": "IC Engine and Gas Turbine Mid Term Exam",
+          "link": "https://raw.githubusercontent.com/iamwsumit/manit/refs/heads/main/content/ic-and-hybrid-engines/pyq/mid_term_ic_engine.pdf"
+        },
+        {
+          "title": "End Term (V Sem)",
+          "desc": "IC Engine and Gas Turbine End Term Exam",
+          "link": "https://raw.githubusercontent.com/iamwsumit/manit/refs/heads/main/content/ic-and-hybrid-engines/pyq/end_term_ic_engine.pdf"
+        },
+        {
+          "title": "End Term (Nov 2025)",
+          "desc": "IC Engine and Gas Turbine End Term Exam - 19 Nov 2025",
+          "link": "https://raw.githubusercontent.com/iamwsumit/manit/refs/heads/main/content/ic-and-hybrid-engines/pyq/end_term_nov_2025.pdf"
+        }
+      ],
+      "Assignments": [],
+      "Books": []
+    }
+  },
+  "gas-dynamics": {
+    "name": "Gas Dynamics",
+    "code": "ME24352",
+    "year": 3,
+    "dep": "me",
+    "data": {
+      "Notes": [],
+      "PYPs": [],
+      "Assignments": [],
+      "Books": []
+    }
+  },
+  "gas-turbines-and-jet-propulsion": {
+    "name": "Gas Turbines and Jet Propulsion",
+    "code": "ME24353",
+    "year": 3,
+    "dep": "me",
+    "data": {
+      "Notes": [],
+      "PYPs": [],
+      "Assignments": [],
+      "Books": []
+    }
+  },
+  "automobile-engineering": {
+    "name": "Automobile Engineering",
+    "code": "ME24354",
+    "year": 3,
+    "dep": "me",
+    "data": {
+      "Notes": [],
+      "PYPs": [],
+      "Assignments": [],
+      "Books": []
+    }
+  },
+  "introduction-to-microfluidics": {
+    "name": "An Introduction to Microfluidics",
+    "code": "ME24355",
+    "year": 3,
+    "dep": "me",
+    "data": {
+      "Notes": [],
+      "PYPs": [],
+      "Assignments": [],
+      "Books": []
+    }
+  },
+  "robotics": {
+    "name": "Robotics",
+    "code": "ME24356",
+    "year": 3,
+    "dep": "me",
+    "data": {
+      "Notes": [],
+      "PYPs": [
+        {
+          "title": "Mid Term (Oct 2025)",
+          "desc": "Robotics in Manufacturing Mid Sem Exam - 07 Oct 2025",
+          "link": "https://raw.githubusercontent.com/iamwsumit/manit/refs/heads/main/content/robotics/pyq/mid_term_oct_2025.pdf"
+        },
+        {
+          "title": "End Term (Nov 2025)",
+          "desc": "Robotics in Manufacturing End Term Exam - Nov 2025",
+          "link": "https://raw.githubusercontent.com/iamwsumit/manit/refs/heads/main/content/robotics/pyq/end_term_nov_2025.pdf"
+        },
+        {
+          "title": "End Term (24 Nov 2025)",
+          "desc": "Robotics in Manufacturing End Sem Exam - 24 Nov 2025",
+          "link": "https://raw.githubusercontent.com/iamwsumit/manit/refs/heads/main/content/robotics/pyq/end_term_nov_2025_set2.pdf"
+        },
+        {
+          "title": "Mini Test (Aug 2026)",
+          "desc": "Robotics Mini Test - 20 Aug 2026",
+          "link": "https://raw.githubusercontent.com/iamwsumit/manit/refs/heads/main/content/robotics/pyq/mini_test_aug_2026.pdf"
+        },
+        {
+          "title": "Surprise Test (2026)",
+          "desc": "Robotics Surprise Test",
+          "link": "https://raw.githubusercontent.com/iamwsumit/manit/refs/heads/main/content/robotics/pyq/surprise_test_2026.pdf"
+        },
+        {
+          "title": "Mid Term (Sep 2026)",
+          "desc": "Robotics Mid Semester Exam - 26 Sep 2026",
+          "link": "https://raw.githubusercontent.com/iamwsumit/manit/refs/heads/main/content/robotics/pyq/mid_term_sep_2026.pdf"
+        },
+        {
+          "title": "End Term (Nov 2026)",
+          "desc": "Robotics End Semester Exam - 26 Nov 2026",
+          "link": "https://raw.githubusercontent.com/iamwsumit/manit/refs/heads/main/content/robotics/pyq/end_term_nov_2026.pdf"
+        }
+      ],
+      "Assignments": [],
+      "Books": []
+    }
+  },
+  "materials-handling": {
+    "name": "Materials Handling",
+    "code": "ME24357",
+    "year": 3,
+    "dep": "me",
+    "data": {
+      "Notes": [],
+      "PYPs": [],
+      "Assignments": [],
+      "Books": []
+    }
+  },
+  "service-operation-management": {
+    "name": "Service Operation Management",
+    "code": "ME24358",
+    "year": 3,
+    "dep": "me",
+    "data": {
+      "Notes": [],
+      "PYPs": [],
+      "Assignments": [],
+      "Books": []
+    }
+  },
+  "statistical-quality-control": {
+    "name": "Statistical Quality Control",
+    "code": "ME24359",
+    "year": 3,
+    "dep": "me",
+    "data": {
+      "Notes": [],
+      "PYPs": [],
+      "Assignments": [],
+      "Books": []
+    }
+  },
+  "mechatronics": {
+    "name": "Mechatronics",
+    "code": "ME24360",
+    "year": 3,
+    "dep": "me",
+    "data": {
+      "Notes": [],
+      "PYPs": [
+        {
+          "title": "Mid Term (Mar 2025)",
+          "desc": "Mechatronics Mid Sem Exam - 20 Mar 2025",
+          "link": "https://raw.githubusercontent.com/iamwsumit/manit/refs/heads/main/content/mechatronics/pyq/mid_term_mar_2025.pdf"
+        },
+        {
+          "title": "End Term (May 2025)",
+          "desc": "Mechatronics End Sem Exam - 16 May 2025",
+          "link": "https://raw.githubusercontent.com/iamwsumit/manit/refs/heads/main/content/mechatronics/pyq/end_term_may_2025.pdf"
+        },
+        {
+          "title": "Mini Test (Feb 2026)",
+          "desc": "Mechatronics Mini Test - 09 Feb 2026",
+          "link": "https://raw.githubusercontent.com/iamwsumit/manit/refs/heads/main/content/mechatronics/pyq/mini_test_feb_2026.pdf"
+        },
+        {
+          "title": "Mid Term (Mar 2026)",
+          "desc": "Mechatronics Mid Sem Exam - 23 Mar 2026",
+          "link": "https://raw.githubusercontent.com/iamwsumit/manit/refs/heads/main/content/mechatronics/pyq/mid_term_mar_2026.pdf"
+        }
+      ],
+      "Assignments": [],
+      "Books": []
+    }
+  },
+  "theory-of-vibrations": {
+    "name": "Theory of Vibrations",
+    "code": "ME24361",
+    "year": 3,
+    "dep": "me",
+    "data": {
+      "Notes": [],
+      "PYPs": [],
+      "Assignments": [],
+      "Books": []
+    }
+  },
+  "mechanics-of-deformable-solids": {
+    "name": "Mechanics of Deformable Solids",
+    "code": "ME24362",
+    "year": 3,
+    "dep": "me",
+    "data": {
+      "Notes": [],
+      "PYPs": [],
+      "Assignments": [],
+      "Books": []
+    }
+  },
+  "fracture-mechanics-and-failure-analysis": {
+    "name": "Fracture Mechanics and Failure Analysis",
+    "code": "ME24363",
+    "year": 3,
+    "dep": "me",
+    "data": {
+      "Notes": [],
+      "PYPs": [],
+      "Assignments": [],
+      "Books": []
+    }
+  },
+  "maintenance-engineering-and-management": {
+    "name": "Maintenance Engineering and Management",
+    "code": "ME24364",
+    "year": 3,
+    "dep": "me",
+    "data": {
+      "Notes": [],
+      "PYPs": [],
+      "Assignments": [],
+      "Books": []
+    }
+  },
+  "product-design-and-development": {
+    "name": "Product Design and Development",
+    "code": "ME24365",
+    "year": 3,
+    "dep": "me",
+    "data": {
+      "Notes": [],
+      "PYPs": [],
+      "Assignments": [],
+      "Books": []
+    }
+  },
+  "theory-of-elasticity-and-plasticity": {
+    "name": "Theory of Elasticity and Plasticity",
+    "code": "ME24366",
+    "year": 3,
+    "dep": "me",
+    "data": {
+      "Notes": [],
+      "PYPs": [],
+      "Assignments": [],
+      "Books": []
+    }
+  },
+  "material-management": {
+    "name": "Material Management",
+    "code": "ME24367",
+    "year": 3,
+    "dep": "me",
+    "data": {
+      "Notes": [],
+      "PYPs": [],
+      "Assignments": [],
+      "Books": []
+    }
+  },
+  "engineering-optimization": {
+    "name": "Engineering Optimization",
+    "code": "ME24368",
+    "year": 3,
+    "dep": "me",
+    "data": {
+      "Notes": [],
+      "PYPs": [],
+      "Assignments": [],
+      "Books": []
+    }
+  },
+  "mechanical-behaviour-of-materials": {
+    "name": "Mechanical Behaviour of Materials",
+    "code": "ME24369",
+    "year": 3,
+    "dep": "me",
+    "data": {
+      "Notes": [],
+      "PYPs": [],
+      "Assignments": [],
+      "Books": []
+    }
+  },
+  "supply-chain-management": {
+    "name": "Supply Chain Management",
+    "code": "ME24370",
+    "year": 3,
+    "dep": "me",
+    "data": {
+      "Notes": [],
+      "PYPs": [],
+      "Assignments": [],
+      "Books": []
     }
   }
 }
