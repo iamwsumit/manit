@@ -1,27 +1,319 @@
-.head-container h1{
-    margin-bottom: 10px;
-    font-size: 28px;
-    font-weight: 600 !important;
-    text-align: center;
+/* Original MANIT Study Portal Theme (Orange: var(--bs-primary), Tint: var(--halkaPrimary)) */
+
+html,
+body {
+  max-width: 100%;
+  overflow-x: clip;
+}
+
+#main-container {
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+}
+
+.container {
+  padding-left: 16px;
+  padding-right: 16px;
+}
+
+.head-container h1 {
+  margin-bottom: 10px;
+  font-size: 28px;
+  font-weight: 600 !important;
+  text-align: center;
 }
 
 .head-container {
-    padding: 30px 0;
+  padding: 24px 0;
 }
 
-footer li i {
-    color: white;
-    padding: 5px;
-    font-size: 17px;
-    background-color: var(--bs-primary);
+/* Header & Responsive Navbar */
+.header-bg {
+  background-color: #ffffff;
+  border-bottom: 1px solid #e9eef2;
 }
 
-header {
-    justify-content: space-between;
+.portal-navbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.portal-nav-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: auto;
+}
+
+.portal-brand-text {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #1f2937;
+  white-space: nowrap;
+}
+
+.nav-toggle-btn {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 8px;
+  border: 1.5px solid #e2e8f0;
+  background-color: #ffffff;
+  color: #1f2937;
+  font-size: 1.2rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.nav-toggle-btn:hover {
+  border-color: var(--bs-primary);
+  background-color: var(--halkaPrimary);
+  color: #b45309;
+}
+
+.portal-nav-menu {
+  display: flex;
+  align-items: center;
+}
+
+.portal-nav-list {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.portal-nav-cta {
+  margin-left: 0.5rem;
 }
 
 @media (max-width: 991px) {
-    header {
-        justify-content: center;
-    }
+  .portal-nav-top {
+    width: 100%;
+  }
+
+  .nav-toggle-btn {
+    display: inline-flex;
+  }
+
+  .portal-nav-menu {
+    display: none;
+    width: 100%;
+    padding-top: 0.75rem;
+    border-top: 1px solid #f1f5f9;
+  }
+
+  .portal-nav-menu.open {
+    display: block;
+  }
+
+  .portal-nav-list {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0.35rem;
+  }
+
+  .portal-nav-list .nav-link {
+    width: 100%;
+    padding: 0.6rem 0.9rem;
+  }
+
+  .portal-nav-cta {
+    margin-left: 0;
+    margin-top: 0.4rem;
+  }
+}
+
+@media (max-width: 420px) {
+  .portal-brand-text {
+    font-size: 1.1rem;
+  }
+}
+
+.nav-pills .nav-link {
+  color: #374151;
+  font-weight: 500;
+  border-radius: 8px;
+  padding: 0.45rem 0.9rem;
+  transition: all 0.2s ease;
+}
+
+.nav-pills .nav-link:hover {
+  background-color: var(--halkaPrimary);
+  color: #b45309;
+}
+
+.nav-pills .nav-link.active,
+.nav-pills .nav-link.nav-active {
+  background-color: var(--bs-primary) !important;
+  color: #ffffff !important;
+  font-weight: 600;
+}
+
+/* Responsive Footer */
+#footer-container {
+  border-top: 1px solid #e9eef2;
+  border-bottom: none;
+}
+
+.portal-footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+@media (max-width: 576px) {
+  .portal-footer {
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    gap: 0.85rem;
+  }
+}
+
+footer li a {
+  text-decoration: none;
+  display: inline-flex;
+}
+
+footer li i {
+  color: #ffffff;
+  padding: 8px;
+  font-size: 16px;
+  border-radius: 8px;
+  background-color: var(--bs-primary);
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+footer li a:hover i {
+  opacity: 0.88;
+  transform: translateY(-1px);
+}
+
+/* Align Bootstrap primary classes with original Orange theme */
+.text-primary {
+  color: #d97706 !important;
+}
+
+.btn-primary {
+  background-color: var(--bs-primary) !important;
+  border-color: var(--bs-primary) !important;
+  color: #ffffff !important;
+}
+
+.btn-primary:hover,
+.btn-primary:focus {
+  background-color: #e69500 !important;
+  border-color: #e69500 !important;
+}
+
+.btn-outline-primary {
+  color: #c26a00 !important;
+  border-color: var(--bs-primary) !important;
+  background-color: transparent;
+}
+
+.btn-outline-primary:hover,
+.btn-outline-primary:focus {
+  background-color: var(--bs-primary) !important;
+  border-color: var(--bs-primary) !important;
+  color: #ffffff !important;
+}
+
+a {
+  color: #c26a00;
+}
+
+a:hover {
+  color: #9a5000;
+}
+
+/* Reusable Action Button (matches View PDF / Download style) */
+.card-btn {
+  flex: 0 0 auto;
+  background-color: var(--halkaPrimary);
+  color: #b45309;
+  padding: 9px 16px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 0.95rem;
+  font-weight: 600;
+  line-height: 1.25;
+  white-space: nowrap;
+  text-align: center;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  transition: all 0.2s ease;
+}
+
+.card-btn:hover {
+  background-color: var(--bs-primary);
+  color: #ffffff;
+}
+
+/* Reusable Subject Code Badge */
+.subject-code-badge {
+  display: inline-block;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: #b45309;
+  background-color: var(--halkaPrimary);
+  border: 1px solid #ffcc80;
+  padding: 3px 9px;
+  border-radius: 6px;
+  letter-spacing: 0.2px;
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* Reusable Contribute CTA Banner */
+.contribute-banner {
+  background-color: #ffffff;
+  border: 1.5px solid #e9eef2;
+  border-radius: 12px;
+  padding: 1rem 1.25rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  max-width: 100%;
+  min-width: 0;
+}
+
+.contribute-banner > div:first-child {
+  min-width: 0;
+  flex: 1 1 240px;
+}
+
+.contribute-banner > div:first-child > div {
+  min-width: 0;
+}
+
+.contribute-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  background-color: var(--halkaPrimary);
+  color: #d97706;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.1rem;
+  flex-shrink: 0;
 }
