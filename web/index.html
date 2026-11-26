@@ -12,12 +12,12 @@
     />
 
     <link rel="stylesheet" href="assets/dist/css/bootstrap.min.css" />
-    <link rel="stylesheet" href="styles/home.css">
+    <link rel="stylesheet" href="styles/home.css" />
     <link rel="stylesheet" href="styles/main.css" />
     <script src="scripts/main.js"></script>
+    <script src="scripts/home.js"></script>
 
     <script type="module" src="/scripts/firebase-analytics.js"></script>
-
 
     <title>NIT Bhopal Study Portal</title>
 
@@ -26,105 +26,173 @@
     <meta property="og:title" content="MANIT Study Portal" />
     <meta
       property="og:description"
-      content="A comprehensive open-source study portal for students of NIT Bhopal,
-      available as a web application and a Flutter-based cross-platform app
-      for Android, Windows, and macOS. The portal provides notes, previous
-      year question papers (PYQs), assignments, and books for different
-      subjects, organized in a structured manner."
+      content="A comprehensive open-source study portal for First Year and Mechanical Engineering students of NIT Bhopal, with official schemes and syllabus for all branches."
     />
     <meta
       property="og:image"
       content="https://manitfirst.web.app/assets/manit.png"
     />
-    <link rel="shortcut icon" href="../assets/manit.png" type="image/x-icon" />
+    <link rel="shortcut icon" href="assets/manit.png" type="image/x-icon" />
     <meta
       name="description"
-      content="A comprehensive open-source study portal for students of NIT Bhopal. The portal provides notes, previous
-    year question papers (PYQs), assignments, and books for different
-    subjects, organized in a structured manner."
+      content="A comprehensive open-source study portal for students of NIT Bhopal. The portal provides notes, previous year question papers (PYQs), assignments, and books organized by subject code."
     />
-
   </head>
   <body>
     <div id="main-container">
       <div class="header-bg" id="header-container"></div>
 
-      <div class="container head-container">
-        <h1>Welcome to MANIT Study Portal</h1>
-      </div>
-      <div class="container subj-container" id="main-container">
-        <a class="subject" href="subjects.html?subj=maths1">
-          <div class="card-icon">
-            <i class="fa-solid fa-square-root-variable"></i>
+      <div class="container py-4">
+        <!-- Hero Title -->
+        <div class="text-center mb-4">
+          <h1 class="fw-bold" style="font-size: 2.25rem; color: #0f172a; margin-bottom: 0.5rem;">
+            MANIT Study Portal
+          </h1>
+          <p class="text-secondary" style="font-size: 1.05rem; max-width: 660px; margin: 0 auto;">
+            Notes, previous year question papers (PYQs), assignments, and official schemes for NIT Bhopal students.
+          </p>
+        </div>
+
+        <!-- Global Search Bar -->
+        <div class="search-wrapper">
+          <i class="fa-solid fa-magnifying-glass search-icon"></i>
+          <input
+            type="text"
+            id="global-search"
+            class="search-input"
+            placeholder="Search by subject name or code (e.g. ME2101, MC1101, Thermodynamics)..."
+            autocomplete="off"
+          />
+          <div id="search-results" class="search-results-dropdown"></div>
+        </div>
+
+        <!-- Prominent Hero Card: First Year (Common to All Branches) -->
+        <a href="branch.html?dept=first_year" class="hero-card">
+          <div class="d-flex align-items-center gap-3">
+            <div class="hero-icon-box">1st</div>
+            <div>
+              <span class="hero-badge">Common to All Branches</span>
+              <h2 class="hero-title">First Year (Semesters 1 &amp; 2)</h2>
+              <p class="hero-desc">
+                Mathematics 1 &amp; 2, Physics, Chemistry, BEEE, Mechanics, Manufacturing, Graphics, Programming, IKS &amp; more.
+              </p>
+            </div>
           </div>
-          <div class="card-title">Mathematics 1</div>
-        </a>
-        <a class="subject" href="subjects.html?subj=beee">
-          <div class="card-icon">
-            <i class="fa-solid fa-bolt-lightning" style="size: 32px"></i>
+          <div class="hero-btn">
+            Explore 1st Year <i class="fa-solid fa-arrow-right"></i>
           </div>
-          <div class="card-title">Basic Electrical Eng.</div>
         </a>
-        <a class="subject" href="subjects.html?subj=m2">
-          <div class="card-icon">
-            <i class="fa-solid fa-square-root-variable"></i>
+
+        <!-- Official Schemes & Syllabus Banner -->
+        <a href="syllabus.html" class="contribute-banner mb-4 text-decoration-none">
+          <div class="d-flex align-items-center gap-3">
+            <div class="contribute-icon">
+              <i class="fa-solid fa-book-bookmark"></i>
+            </div>
+            <div>
+              <div class="fw-bold" style="color: #1f2937; font-size: 1rem;">Official B.Tech Schemes &amp; Syllabus (2024 &amp; 2025–26 Batches)</div>
+              <div class="text-secondary" style="font-size: 0.85rem;">Direct official PDFs for all engineering branches &amp; latest First Year syllabus</div>
+            </div>
           </div>
-          <div class="card-title">Mathematics 2</div>
+          <span class="card-btn" style="flex: 0 0 auto; font-size: 0.9rem; padding: 8px 16px;">View All Schemes <i class="fa-solid fa-arrow-right"></i></span>
         </a>
-        <a class="subject" href="subjects.html?subj=mechanics">
-          <div class="card-icon">
-            <i class="fa-solid fa-scale-unbalanced-flip"></i>
+
+        <!-- Reusable Upload Content CTA -->
+        <div id="contribute-container" class="mb-4"></div>
+
+        <!-- Department Branches Section -->
+        <div class="d-flex align-items-center justify-content-between mb-3 mt-4">
+          <div>
+            <h3 class="fw-bold m-0" style="font-size: 1.4rem; color: #1e293b;">
+              Explore by Department
+            </h3>
+            <p class="text-muted m-0" style="font-size: 0.9rem;">
+              Currently active for First Year and Mechanical Engineering (ME). Other branches coming soon.
+            </p>
           </div>
-          <div class="card-title">Engineering Mechanics</div>
-        </a>
-        <a class="subject" href="subjects.html?subj=chemistry">
-          <div class="card-icon">
-            <i class="fa-solid fa-flask"></i>
+        </div>
+
+        <!-- Branches Grid -->
+        <div class="branch-container">
+          <!-- ME -->
+          <a class="branch-card" href="branch.html?dept=me">
+            <div class="card-icon">
+              <i class="fa-solid fa-gear"></i>
+            </div>
+            <div class="card-title">Mechanical Engineering</div>
+            <p class="card-subtitle">Core &amp; elective subjects with subject codes</p>
+          </a>
+
+          <!-- CSE (Coming Soon) -->
+          <div class="branch-card coming-soon">
+            <span class="coming-soon-badge">Coming Soon</span>
+            <div class="card-icon">
+              <i class="fa-solid fa-laptop-code"></i>
+            </div>
+            <div class="card-title">Computer Science &amp; Eng.</div>
+            <p class="card-subtitle">Resources coming soon. Check Schemes &amp; Syllabus for curriculum.</p>
           </div>
-          <div class="card-title">Engineering Chemistry</div>
-        </a>
-        <a class="subject" href="subjects.html?subj=physics">
-          <div class="card-icon">
-            <i class="fa-solid fa-atom"></i>
+
+          <!-- ECE (Coming Soon) -->
+          <div class="branch-card coming-soon">
+            <span class="coming-soon-badge">Coming Soon</span>
+            <div class="card-icon">
+              <i class="fa-solid fa-tower-broadcast"></i>
+            </div>
+            <div class="card-title">Electronics &amp; Comm.</div>
+            <p class="card-subtitle">Resources coming soon. Check Schemes &amp; Syllabus for curriculum.</p>
           </div>
-          <div class="card-title">Physics</div>
-        </a>
-        <a class="subject" href="subjects.html?subj=evs">
-          <div class="card-icon">
-            <i class="fa-solid fa-earth-americas"></i>
+
+          <!-- EE (Coming Soon) -->
+          <div class="branch-card coming-soon">
+            <span class="coming-soon-badge">Coming Soon</span>
+            <div class="card-icon">
+              <i class="fa-solid fa-bolt-lightning"></i>
+            </div>
+            <div class="card-title">Electrical Engineering</div>
+            <p class="card-subtitle">Resources coming soon. Check Schemes &amp; Syllabus for curriculum.</p>
           </div>
-          <div class="card-title">Environmental Science</div>
-        </a>
-        <a class="subject" href="subjects.html?subj=biology">
-          <div class="card-icon">
-            <i class="fa-solid fa-stethoscope"></i>
+
+          <!-- Civil (Coming Soon) -->
+          <div class="branch-card coming-soon">
+            <span class="coming-soon-badge">Coming Soon</span>
+            <div class="card-icon">
+              <i class="fa-solid fa-trowel-bricks"></i>
+            </div>
+            <div class="card-title">Civil Engineering</div>
+            <p class="card-subtitle">Resources coming soon. Check Schemes &amp; Syllabus for curriculum.</p>
           </div>
-          <div class="card-title">Biology for Engineers</div>
-        </a>
-        <a class="subject" href="subjects.html?subj=manufacturing-science">
-          <div class="card-icon">
-            <i class="fa-solid fa-screwdriver"></i>
+
+          <!-- Chemical (Coming Soon) -->
+          <div class="branch-card coming-soon">
+            <span class="coming-soon-badge">Coming Soon</span>
+            <div class="card-icon">
+              <i class="fa-solid fa-flask-vial"></i>
+            </div>
+            <div class="card-title">Chemical Engineering</div>
+            <p class="card-subtitle">Resources coming soon. Check Schemes &amp; Syllabus for curriculum.</p>
           </div>
-          <div class="card-title">Manufacturing Science</div>
-        </a>
-        <a class="subject" href="subjects.html?subj=graphics">
-          <div class="card-icon">
-            <i class="fa-solid fa-house-laptop"></i>
+
+          <!-- MME (Coming Soon) -->
+          <div class="branch-card coming-soon">
+            <span class="coming-soon-badge">Coming Soon</span>
+            <div class="card-icon">
+              <i class="fa-solid fa-atom"></i>
+            </div>
+            <div class="card-title">Materials &amp; Metallurgical</div>
+            <p class="card-subtitle">Resources coming soon. Check Schemes &amp; Syllabus for curriculum.</p>
           </div>
-          <div class="card-title">Engineering Graphics</div>
-        </a>
-        <a class="subject" href="subjects.html?subj=computer-programming">
-          <div class="card-icon">
-            <i class="fa-solid fa-laptop-code"></i>
+
+          <!-- EScE (Coming Soon) -->
+          <div class="branch-card coming-soon">
+            <span class="coming-soon-badge">Coming Soon</span>
+            <div class="card-icon">
+              <i class="fa-solid fa-car-battery"></i>
+            </div>
+            <div class="card-title">Energy &amp; Electric Vehicles</div>
+            <p class="card-subtitle">Resources coming soon. Check Schemes &amp; Syllabus for curriculum.</p>
           </div>
-          <div class="card-title">Computer Programming</div>
-        </a>
-        <a class="subject" href="subjects.html?subj=communication-skills">
-          <div class="card-icon">
-            <i class="fa-solid fa-comments"></i>
-          </div>
-          <div class="card-title">Communication Skills</div>
-        </a>
+        </div>
       </div>
     </div>
 
