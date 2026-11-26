@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, shrink-to-fit=no"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+
+    <link rel="stylesheet" href="assets/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="styles/home.css" />
+    <link rel="stylesheet" href="styles/main.css" />
+    <script src="scripts/main.js"></script>
+    <script src="scripts/branch.js"></script>
+
+    <script type="module" src="/scripts/firebase-analytics.js"></script>
+
+    <title>Department - MANIT Study Portal</title>
+
+    <meta property="og:url" content="https://manitfirst.web.app/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="MANIT Study Portal" />
+    <meta
+      property="og:description"
+      content="Department syllabus, notes, assignments, and previous year question papers for NIT Bhopal."
+    />
+    <meta
+      property="og:image"
+      content="https://manitfirst.web.app/assets/manit.png"
+    />
+    <link rel="shortcut icon" href="assets/manit.png" type="image/x-icon" />
+  </head>
+  <body>
+    <div id="main-container">
+      <div class="header-bg" id="header-container"></div>
+
+      <div class="container py-3" id="branch-content">
+        <!-- Breadcrumbs -->
+        <nav aria-label="breadcrumb" class="mb-3">
+          <ol class="breadcrumb" style="font-size: 0.9rem;">
+            <li class="breadcrumb-item"><a href="/" class="text-decoration-none">Home</a></li>
+            <li class="breadcrumb-item active text-truncate" id="dept-breadcrumb" aria-current="page">Department</li>
+          </ol>
+        </nav>
+
+        <!-- Department Header -->
+        <div class="d-flex flex-wrap align-items-center justify-content-between gap-3 mb-4 pb-2 border-bottom">
+          <div>
+            <h1 class="fw-bold mb-1" id="dept-title" style="font-size: 1.85rem; color: #0f172a;">Department</h1>
+            <p class="text-secondary mb-0" id="dept-desc" style="font-size: 0.95rem;"></p>
+          </div>
+          <span class="badge font-monospace px-3 py-2 rounded-pill" id="subject-count-badge" style="font-size: 0.85rem; background-color: var(--halkaPrimary); color: #b45309; border: 1px solid #ffcc80;">
+            Loading...
+          </span>
+        </div>
+
+        <!-- Quick Scheme & Syllabus Hub for this department -->
+        <div class="syllabus-hub" id="dept-syllabus-hub">
+          <div class="syllabus-hub-header">
+            <div class="d-flex align-items-center gap-2">
+              <i class="fa-solid fa-book-bookmark text-primary" style="font-size: 1.25rem;"></i>
+              <h3 class="syllabus-hub-title">Official Scheme &amp; Syllabus</h3>
+            </div>
+            <a href="syllabus.html" class="text-decoration-none fw-semibold" style="font-size: 0.85rem;">
+              All Schemes →
+            </a>
+          </div>
+          <div id="syllabus-list" class="syllabus-grid">
+            <!-- Rendered by JS -->
+          </div>
+        </div>
+
+        <!-- Subjects Filter Header -->
+        <div class="d-flex flex-wrap align-items-center justify-content-between gap-3 mb-3 mt-4">
+          <h3 class="fw-bold m-0" style="font-size: 1.35rem; color: #1e293b;">
+            All Subjects
+          </h3>
+          <div class="position-relative" style="min-width: 0; width: 100%; max-width: 380px; flex: 1 1 220px;">
+            <i class="fa-solid fa-magnifying-glass position-absolute text-muted" style="left: 12px; top: 50%; transform: translateY(-50%); font-size: 0.9rem;"></i>
+            <input
+              type="text"
+              id="branch-subject-search"
+              class="form-control form-control-sm ps-5"
+              placeholder="Search by subject name or code..."
+              style="border-radius: 8px; border-color: #e9eef2; padding-top: 8px; padding-bottom: 8px;"
+            />
+          </div>
+        </div>
+
+        <!-- Subjects Grid (Sequential as per year in data.json, no year filter tabs) -->
+        <div class="subj-container" id="subjects-grid">
+          <!-- Rendered by JS -->
+        </div>
+
+        <!-- Reusable Contribute Banner -->
+        <div id="contribute-container" class="mt-4"></div>
+      </div>
+    </div>
+
+    <div class="header-bg py-2 mt-5" id="footer-container"></div>
+  </body>
+</html>
