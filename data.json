@@ -1510,18 +1510,6 @@
       ]
     }
   },
-  "indian-knowledge-systems": {
-    "name": "Indian Knowledge Systems and Cognitive Well Being",
-    "code": "HS1112",
-    "year": 1,
-    "dep": "first_year",
-    "data": {
-      "Notes": [],
-      "PYPs": [],
-      "Assignments": [],
-      "Books": []
-    }
-  },
   "applied-numerical-methods": {
     "name": "Applied Numerical Methods",
     "code": "MCMT2001",
@@ -1742,18 +1730,6 @@
       "Books": []
     }
   },
-  "professional-practices": {
-    "name": "Professional Practices",
-    "code": "ME2108",
-    "year": 2,
-    "dep": "me",
-    "data": {
-      "Notes": [],
-      "PYPs": [],
-      "Assignments": [],
-      "Books": []
-    }
-  },
   "entrepreneurship-and-ipr": {
     "name": "Entrepreneurship and IPR",
     "code": "ME2109",
@@ -1778,18 +1754,6 @@
           "link": "https://raw.githubusercontent.com/iamwsumit/manit/refs/heads/main/content/entrepreneurship-and-ipr/pyq/end_term_nov_2023.pdf"
         }
       ],
-      "Assignments": [],
-      "Books": []
-    }
-  },
-  "electrical-engineering-and-machines": {
-    "name": "Electrical Engineering and Machines",
-    "code": "EE2209",
-    "year": 2,
-    "dep": "me",
-    "data": {
-      "Notes": [],
-      "PYPs": [],
       "Assignments": [],
       "Books": []
     }
@@ -1843,18 +1807,6 @@
           "link": "https://raw.githubusercontent.com/iamwsumit/manit/refs/heads/main/content/mechanical-drawing-and-cad/pyq/mini_test_2022.pdf"
         }
       ],
-      "Assignments": [],
-      "Books": []
-    }
-  },
-  "fluid-mechanics-and-fluid-power": {
-    "name": "Fluid Mechanics & Fluid Power",
-    "code": "ME2202",
-    "year": 2,
-    "dep": "me",
-    "data": {
-      "Notes": [],
-      "PYPs": [],
       "Assignments": [],
       "Books": []
     }
@@ -2426,54 +2378,6 @@
       "Books": []
     }
   },
-  "gas-dynamics": {
-    "name": "Gas Dynamics",
-    "code": "ME24352",
-    "year": 3,
-    "dep": "me",
-    "data": {
-      "Notes": [],
-      "PYPs": [],
-      "Assignments": [],
-      "Books": []
-    }
-  },
-  "gas-turbines-and-jet-propulsion": {
-    "name": "Gas Turbines and Jet Propulsion",
-    "code": "ME24353",
-    "year": 3,
-    "dep": "me",
-    "data": {
-      "Notes": [],
-      "PYPs": [],
-      "Assignments": [],
-      "Books": []
-    }
-  },
-  "automobile-engineering": {
-    "name": "Automobile Engineering",
-    "code": "ME24354",
-    "year": 3,
-    "dep": "me",
-    "data": {
-      "Notes": [],
-      "PYPs": [],
-      "Assignments": [],
-      "Books": []
-    }
-  },
-  "introduction-to-microfluidics": {
-    "name": "An Introduction to Microfluidics",
-    "code": "ME24355",
-    "year": 3,
-    "dep": "me",
-    "data": {
-      "Notes": [],
-      "PYPs": [],
-      "Assignments": [],
-      "Books": []
-    }
-  },
   "robotics": {
     "name": "Robotics",
     "code": "ME24356",
@@ -2522,42 +2426,6 @@
       "Books": []
     }
   },
-  "materials-handling": {
-    "name": "Materials Handling",
-    "code": "ME24357",
-    "year": 3,
-    "dep": "me",
-    "data": {
-      "Notes": [],
-      "PYPs": [],
-      "Assignments": [],
-      "Books": []
-    }
-  },
-  "service-operation-management": {
-    "name": "Service Operation Management",
-    "code": "ME24358",
-    "year": 3,
-    "dep": "me",
-    "data": {
-      "Notes": [],
-      "PYPs": [],
-      "Assignments": [],
-      "Books": []
-    }
-  },
-  "statistical-quality-control": {
-    "name": "Statistical Quality Control",
-    "code": "ME24359",
-    "year": 3,
-    "dep": "me",
-    "data": {
-      "Notes": [],
-      "PYPs": [],
-      "Assignments": [],
-      "Books": []
-    }
-  },
   "mechatronics": {
     "name": "Mechatronics",
     "code": "ME24360",
@@ -2587,126 +2455,6 @@
           "link": "https://raw.githubusercontent.com/iamwsumit/manit/refs/heads/main/content/mechatronics/pyq/mid_term_mar_2026.pdf"
         }
       ],
-      "Assignments": [],
-      "Books": []
-    }
-  },
-  "theory-of-vibrations": {
-    "name": "Theory of Vibrations",
-    "code": "ME24361",
-    "year": 3,
-    "dep": "me",
-    "data": {
-      "Notes": [],
-      "PYPs": [],
-      "Assignments": [],
-      "Books": []
-    }
-  },
-  "mechanics-of-deformable-solids": {
-    "name": "Mechanics of Deformable Solids",
-    "code": "ME24362",
-    "year": 3,
-    "dep": "me",
-    "data": {
-      "Notes": [],
-      "PYPs": [],
-      "Assignments": [],
-      "Books": []
-    }
-  },
-  "fracture-mechanics-and-failure-analysis": {
-    "name": "Fracture Mechanics and Failure Analysis",
-    "code": "ME24363",
-    "year": 3,
-    "dep": "me",
-    "data": {
-      "Notes": [],
-      "PYPs": [],
-      "Assignments": [],
-      "Books": []
-    }
-  },
-  "maintenance-engineering-and-management": {
-    "name": "Maintenance Engineering and Management",
-    "code": "ME24364",
-    "year": 3,
-    "dep": "me",
-    "data": {
-      "Notes": [],
-      "PYPs": [],
-      "Assignments": [],
-      "Books": []
-    }
-  },
-  "product-design-and-development": {
-    "name": "Product Design and Development",
-    "code": "ME24365",
-    "year": 3,
-    "dep": "me",
-    "data": {
-      "Notes": [],
-      "PYPs": [],
-      "Assignments": [],
-      "Books": []
-    }
-  },
-  "theory-of-elasticity-and-plasticity": {
-    "name": "Theory of Elasticity and Plasticity",
-    "code": "ME24366",
-    "year": 3,
-    "dep": "me",
-    "data": {
-      "Notes": [],
-      "PYPs": [],
-      "Assignments": [],
-      "Books": []
-    }
-  },
-  "material-management": {
-    "name": "Material Management",
-    "code": "ME24367",
-    "year": 3,
-    "dep": "me",
-    "data": {
-      "Notes": [],
-      "PYPs": [],
-      "Assignments": [],
-      "Books": []
-    }
-  },
-  "engineering-optimization": {
-    "name": "Engineering Optimization",
-    "code": "ME24368",
-    "year": 3,
-    "dep": "me",
-    "data": {
-      "Notes": [],
-      "PYPs": [],
-      "Assignments": [],
-      "Books": []
-    }
-  },
-  "mechanical-behaviour-of-materials": {
-    "name": "Mechanical Behaviour of Materials",
-    "code": "ME24369",
-    "year": 3,
-    "dep": "me",
-    "data": {
-      "Notes": [],
-      "PYPs": [],
-      "Assignments": [],
-      "Books": []
-    }
-  },
-  "supply-chain-management": {
-    "name": "Supply Chain Management",
-    "code": "ME24370",
-    "year": 3,
-    "dep": "me",
-    "data": {
-      "Notes": [],
-      "PYPs": [],
       "Assignments": [],
       "Books": []
     }
