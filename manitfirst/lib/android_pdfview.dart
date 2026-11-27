@@ -1,5 +1,6 @@
 import 'dart:async';
 import 'dart:io';
+
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
@@ -12,7 +13,7 @@ import 'package:path_provider/path_provider.dart';
 class AndroidPDFView extends StatefulWidget {
   final String filePath;
   final String title;
-  final int fileType; // 0 for URL, 1 for asset and 2 for downloaded files
+  final int fileType; // 0 for URL, 1 for asset, 2 for downloaded files
 
   const AndroidPDFView({
     super.key,
@@ -26,117 +27,165 @@ class AndroidPDFView extends StatefulWidget {
 }
 
 class AndroidPDFViewState extends State<AndroidPDFView> {
+  File? file;
+  String? errorMessage;
+
   @override
   void initState() {
     super.initState();
     configure();
   }
 
-  void configure() async {
-    final dirPath = (await getApplicationSupportDirectory()).path;
-    if (widget.fileType == 1) {
-      if (SubjectState.isDownloaded(dirPath, widget.title)) {
-        debugPrint('File is already saved, showing the pdf');
-        setState(() {
-          file = File('$dirPath/${SubjectState.getFileName(widget.title)}');
-        });
-      } else {
-        debugPrint('Asset is not saved in file, converting...');
-        fromAsset(widget.filePath, SubjectState.getFileName(widget.title))
-            .then((val) {
+  Future<void> configure() async {
+    try {
+      final dirPath = (await getApplicationSupportDirectory()).path;
+      if (widget.fileType == 1) {
+        if (SubjectState.isDownloaded(dirPath, widget.title)) {
+          if (!mounted) return;
           setState(() {
-            file = val;
+            file = File('$dirPath/${SubjectState.getFileName(widget.title)}');
           });
+        } else {
+          final loaded =
+              await fromAsset(widget.filePath, SubjectState.getFileName(widget.title));
+          if (!mounted) return;
+          setState(() {
+            file = loaded;
+          });
+        }
+      } else if (widget.fileType == 0) {
+        if (SubjectState.isDownloaded(dirPath, widget.filePath)) {
+          if (!mounted) return;
+          setState(() {
+            file =
+                File('$dirPath/${SubjectState.getFileName(widget.filePath)}');
+          });
+        } else {
+          final loaded = await createFileOfPdfUrl(
+            widget.filePath,
+            SubjectState.getFileName(widget.filePath),
+          );
+          if (!mounted) return;
+          setState(() {
+            file = loaded;
+          });
+        }
+      } else {
+        if (!mounted) return;
+        setState(() {
+          file = File(widget.filePath);
         });
       }
-    } else if (widget.fileType == 0) {
-      if (SubjectState.isDownloaded(dirPath, widget.filePath)) {
-        debugPrint('File is already downloaded, showing the pdf');
-        setState(() {
-          file = File('$dirPath/${SubjectState.getFileName(widget.filePath)}');
-        });
-      } else {
-        createFileOfPdfUrl(
-                widget.filePath, SubjectState.getFileName(widget.filePath))
-            .then((val) {
-          setState(() {
-            file = val;
-          });
-        });
-      }
-    } else {
+    } catch (e) {
+      debugPrint('Failed to load PDF: $e');
+      if (!mounted) return;
+      Utils.showToast(msg: 'Unable to open PDF');
       setState(() {
-        file = File(widget.filePath);
+        errorMessage = 'Could not load this PDF. Please try again.';
       });
     }
   }
 
   Future<File> createFileOfPdfUrl(String url, String fileName) async {
-    Completer<File> completer = Completer();
+    final client = HttpClient();
+    client.connectionTimeout = const Duration(seconds: 15);
     try {
-      var request = await HttpClient().getUrl(Uri.parse(url));
-      var response = await request.close();
-      var bytes = await consolidateHttpClientResponseBytes(response);
-      var dir = await getApplicationSupportDirectory();
-      print("Download files");
-      File file = File("${dir.path}/$fileName");
-
-      await file.writeAsBytes(bytes, flush: true);
-      completer.complete(file);
-    } catch (e) {
-      Utils.showToast(msg: 'Something went wrong while parsing PDF');
-      Navigator.pop(context);
+      final request = await client.getUrl(Uri.parse(url));
+      request.headers.set(HttpHeaders.userAgentHeader, 'Mozilla/5.0');
+      final response =
+          await request.close().timeout(const Duration(seconds: 25));
+      if (response.statusCode != HttpStatus.ok) {
+        throw HttpException('HTTP ${response.statusCode}');
+      }
+      final bytes = await consolidateHttpClientResponseBytes(response);
+      if (bytes.isEmpty) {
+        throw const FormatException('Empty PDF response');
+      }
+      final dir = await getApplicationSupportDirectory();
+      final outFile = File('${dir.path}/$fileName');
+      await outFile.writeAsBytes(bytes, flush: true);
+      return outFile;
+    } finally {
+      client.close(force: true);
     }
-
-    return completer.future;
   }
 
-  File? file;
-
   Future<File> fromAsset(String asset, String filename) async {
-    Completer<File> completer = Completer();
-
-    try {
-      var dir = await getApplicationSupportDirectory();
-      File file = File("${dir.path}/$filename");
-      debugPrint(file.path);
-      var data = await rootBundle.load(asset);
-      var bytes = data.buffer.asUint8List();
-      await file.writeAsBytes(bytes, flush: true);
-      completer.complete(file);
-    } catch (e) {
-      Utils.showToast(msg: 'Something went wrong while parsing PDF');
-      Navigator.pop(context);
-    }
-
-    return completer.future;
+    final dir = await getApplicationSupportDirectory();
+    final outFile = File('${dir.path}/$filename');
+    final data = await rootBundle.load(asset);
+    final bytes = data.buffer.asUint8List();
+    await outFile.writeAsBytes(bytes, flush: true);
+    return outFile;
   }
 
   @override
   Widget build(BuildContext context) {
-    debugPrint(widget.filePath);
     return Scaffold(
       appBar: AppBar(
         leading: IconButton(
           icon: const Icon(Icons.arrow_back),
           onPressed: () => Navigator.pop(context),
         ),
-        title: Text(widget.title),
+        title: Text(
+          widget.title,
+          maxLines: 1,
+          overflow: TextOverflow.ellipsis,
+        ),
       ),
       resizeToAvoidBottomInset: false,
       backgroundColor: Theme.of(context).scaffoldBackgroundColor,
-      body: (file == null)
-          ? Center(child: CircularProgressIndicator(color: MyTheme.primary))
-          : PDFView(
-              pageSnap: false,
-              pageFling: false,
-              nightMode: Utils.isDarkTheme(),
-              autoSpacing: false,
-              filePath: file!.path,
-              backgroundColor: Theme.of(context).scaffoldBackgroundColor,
-              fitPolicy: FitPolicy.WIDTH,
-              preventLinkNavigation: true,
-            ),
+      body: errorMessage != null
+          ? Center(
+              child: Padding(
+                padding: const EdgeInsets.all(24),
+                child: Column(
+                  mainAxisSize: MainAxisSize.min,
+                  children: [
+                    const Icon(
+                      Icons.picture_as_pdf_outlined,
+                      size: 42,
+                      color: MyTheme.primary,
+                    ),
+                    const SizedBox(height: 12),
+                    Text(
+                      errorMessage!,
+                      textAlign: TextAlign.center,
+                    ),
+                    const SizedBox(height: 14),
+                    FilledButton(
+                      onPressed: () {
+                        setState(() {
+                          errorMessage = null;
+                          file = null;
+                        });
+                        configure();
+                      },
+                      style: FilledButton.styleFrom(
+                        backgroundColor: MyTheme.primary,
+                        foregroundColor: Colors.white,
+                      ),
+                      child: const Text('Retry'),
+                    ),
+                  ],
+                ),
+              ),
+            )
+          : file == null
+              ? const Center(
+                  child: CircularProgressIndicator(color: MyTheme.primary),
+                )
+              : PDFView(
+                  pageSnap: false,
+                  pageFling: false,
+                  nightMode: Utils.isDarkTheme(),
+                  autoSpacing: false,
+                  showScrollIndicators: true,
+                  filePath: file!.path,
+                  backgroundColor: Theme.of(context).scaffoldBackgroundColor,
+                  fitPolicy: FitPolicy.WIDTH,
+                  preventLinkNavigation: true,
+                ),
     );
   }
 }
