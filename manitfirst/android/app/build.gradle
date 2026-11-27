@@ -5,10 +5,10 @@ plugins {
     id "dev.flutter.flutter-gradle-plugin"
 }
 
-var keystoreProperties = Properties()
+var keystoreProperties = new Properties()
 var keystorePropertiesFile = rootProject.file("project.properties")
 if (keystorePropertiesFile.exists()) {
-    keystoreProperties.load(keystorePropertiesFile.inputStream())
+    keystoreProperties.load(new FileInputStream(keystorePropertiesFile))
 }
 
 android {
@@ -32,16 +32,18 @@ android {
         // For more information, see: https://flutter.dev/to/review-gradle-config.
         minSdk = flutter.minSdkVersion
         targetSdk = flutter.targetSdkVersion
-        versionCode = 2
-        versionName = '2.0'
+        versionCode = 3
+        versionName = '2.1.0'
     }
 
     signingConfigs {
         release {
-            storeFile = file(keystoreProperties["storeFile"])
-            storePassword = keystoreProperties["storePassword"]
-            keyAlias = keystoreProperties["keyAlias"]
-            keyPassword = keystoreProperties["keyPassword"]
+            if (keystoreProperties["storeFile"] != null) {
+                storeFile file(keystoreProperties["storeFile"])
+                storePassword keystoreProperties["storePassword"]
+                keyAlias keystoreProperties["keyAlias"]
+                keyPassword keystoreProperties["keyPassword"]
+            }
         }
     }
 
