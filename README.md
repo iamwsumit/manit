@@ -69,16 +69,16 @@ The application uses two main JSON files for data management:
      "subject_code": {
        "name": "Subject Name",
        "data": {
-         "notes": [
+         "Notes": [
            {
              "title": "Resource Title",
              "desc": "Resource Description",
              "link": "Raw GitHub URL to PDF"
            }
          ],
-         "pyq": [...],
-         "assignments": [...],
-         "books": [...]
+         "PYPs": [],
+         "Assignments": [],
+         "Books": []
        }
      }
    }
@@ -152,14 +152,14 @@ Click the **Fork** button on GitHub and clone your forked repo locally.
 
 - **Adding Study Resources**
   * Add your PDF resources for **notes, PYQs, assignments, or books** to the respective directory under `/content/[subject]/[category]`
-  * Update `data.json` with the resource information:<br><br>
+  * Update `data.json` under the matching subject and use the existing case-sensitive category key (`Notes`, `PYPs`, `Assignments`, or `Books`). This example adds a note:<br><br>
   
     ```json
     {
         "subject_id": {
             "name" : "Subject Name",
             "data": {
-                "category": [
+                "Notes": [
                     {
                         "title": "Your Resource Title",
                         "desc": "Brief Description",
